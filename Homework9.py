@@ -1,0 +1,7 @@
+def royxatda_bormi(royxat,element):
+    if len(royxat)==0:
+        return False
+    if royxat[0]==element:
+        return True
+    return royxatda_bormi(royxat[1:],element)
+print (royxatda_bormi([1,2,3,4,5,6],7))
